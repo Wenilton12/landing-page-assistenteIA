@@ -121,6 +121,7 @@ Este projeto é open source e está disponível sob a [Licença MIT](LICENSE).
 ## 📞 Contato
 
 Se você tem alguma dúvida ou sugestão, sinta-se à vontade para entrar em contato!
+Email: weniltonferreira@outlook.com
 
 ---
 
